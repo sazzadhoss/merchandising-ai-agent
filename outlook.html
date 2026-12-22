@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07111f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Merch AI"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>Merchandising AI Agent — OUTLOOK</title>
 <meta name="description" content="OUTLOOK automation scripts by Sazzad Hossen.">
 <style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:#07111f;color:#e8f1ff}
@@ -31,4 +31,4 @@ grid.innerHTML=DATA.filter(c=>(c.name+" "+c.desc+" "+c.how).toLowerCase().includ
 <div class="how"><b>How to use:</b> ${c.how}</div><div class="meta">${c.date}${c.size?" · "+c.size:""}</div>
 ${c.dl?`<a class="dl" href="${c.dl}" download>⬇ Download</a>`:`<div class="private">Private data — download not included</div>`}</article>`).join("")||"<p>No script found.</p>"}
 document.getElementById('q').oninput=render;render();
-</script></body></html>
+</script><script src="pwa.js" defer></script></body></html>
