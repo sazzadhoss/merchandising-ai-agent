@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-22",
+  "date_label": "Tuesday, 22 December 2026",
+  "last_updated": "22 Dec 2026, 23:13 Asia/Dhaka",
+  "source": "PepperMail important-mail summaries + Pepper checks",
+  "count": 20,
+  "items": [
+    {
+      "time": "09:42",
+      "sender": "Saddam Hossain (SCM)",
+      "subject": "No Booking without CS — management CS approval gate",
+      "detail": "Dec'26 booking cholche, kintu CS approval confirmation mail-e nai. Approval chara booking continue kora jabe na.",
+      "action": "Soikat Sir / Saddam Sir-er kache CS approval status confirm; na thakle age approval nao, tarpor YKK/Apex/Huge Bamboo/Freudenberg/Coats booking.",
+      "priority": "Urgent",
+      "status": "Pending",
+      "cat": "Approval"
+    },
+    {
+      "time": "09:50–12:30",
+      "sender": "Sujana (DFFSL) / Esther Yau / Man Lee — Chun Wo Ho",
+      "subject": "Nov elastic sea booking: 33 cartons pickup today, MAERSK VLADIVOSTOK V.652W",
+      "detail": "Carrier cut-off egiye esheche Christmas-er jonno. Closing 22 Dec, ETD 27 Dec, ETA 7 Jan 2027. Pickup window 14:00–16:00 confirm, Royal Uni driver/space reserve chase cholchilo. Rate USD 78/CBM (under 2.99).",
+      "action": "Pickup/handover complete hoyeche kina confirm; miss hole next vessel/ETD nao. Draft BL + draft HBL check/confirm.",
+      "priority": "Urgent",
+      "status": "Pending",
+      "cat": "Shipment"
+    },
+    {
+      "time": "12:16",
+      "sender": "Liz Yang — Etextint",
+      "subject": "Nov balance PI S20261210144 ready to ship: 2.3 kg / 1 carton, TT copy pending",
+      "detail": "Goods ready, TT copy chaiche. 22 Dec-e asa Etextint TT copy US$47,633.70 onno 2 PI-r jonno, balance PI-r na. NAL5 test failed point-o ache.",
+      "action": "Commercial-ke balance PI TT arrange korte bolo, copy Liz-ke pathao; tarpor ship mode/ETD/AWB confirm.",
+      "priority": "Urgent",
+      "status": "Pending",
+      "cat": "Payment"
+    },
+    {
+      "time": "13:00",
+      "sender": "Rakibul Islam Shagor (Apparel Link / Commercial)",
+      "subject": "CADICA TT copy arrived: US$20,929.50, PI-HK26SO2011352",
+      "detail": "21 Dec TT proposal reject hoyechilo (PI expired / entity mismatch), kintu 22 Dec TT copy eshe geche. VF test-report comment/validity ekhono pending.",
+      "action": "TT copy CADICA-ke forward, goods-ready/ETD chase; VF test-status reply follow-up.",
+      "priority": "High",
+      "status": "Pending",
+      "cat": "Payment"
+    },
+    {
+      "time": "13:08–13:09",
+      "sender": "Munna + Rakibul Islam Shagor (Commercial)",
+      "subject": "20 supplier TT payment copies received (Nov buy)",
+      "detail": "Etextint US$47,633.70, Universal Star/Huge Bamboo US$18,712.85, UTS US$15,570.40, Sunnytex US$14,183.40, UTX/Unitex US$11,999.70, Toray US$10,370.40, Hua Feng US$6,222.50, Micro-Pak US$5,289.60, Prym part US$4,570.67, Wilson part US$6,111.38, Best Pacific part US$25,569.64, Morito US$1,025.20, NIFCO US$620.15, Button US$452.12, BSN US$142.80 (already mailed), Faswell part US$1,144.79, Zhejiang Weixing/SAB US$1,938.55, Checkpoint Security + Waist Tag US$2,733.93 kore (same PDF — duplicate check). Chun Wo Ho / Shinih / Goldmine TT copy ekhono ashe nai.",
+      "action": "19 TT-copy forwarding draft BSN short format-e attachment shoho requeue + old attachment-less draft delete; Sazzad check kore send. Supplier-ke fund receipt confirm, packing list/invoice/pick-up address chao.",
+      "priority": "High",
+      "status": "Pending",
+      "cat": "Payment"
+    },
+    {
+      "time": "Morning",
+      "sender": "Razib Hasan — UTX/Unitex",
+      "subject": "Nov shipment pre-alert: MAERSK MONGLA, ETD Hong Kong 21 Dec, ETA Chattogram 5 Jan 2027 tentative",
+      "detail": "5–8 din delay hote pare. OHBL courier chaowa hoyeche. Pore bulk docs very urgent mail, faster flight request.",
+      "action": "OHBL/AWB information confirm; payment by 24 Dec draft send decision.",
+      "priority": "High",
+      "status": "Waiting",
+      "cat": "Shipment"
+    },
+    {
+      "time": "15:04",
+      "sender": "Nancy Li — Wilson",
+      "subject": "Dec revised PI A392448 REV1: US$300.90 exact, combined Wilson US$10,845.56",
+      "detail": "Frozen Foam 500 Yds, TNF Black 600 Yds, Elevation Orange 350 Yds, M3NC 412 Yds. Delivery 4–5 weeks, exact ETD nai. M3NC article 59750 @ US$0.125 vs booking 57966 / chart 7mm US$0.1125 — confirm pending. CNY holiday 4–14 Feb 2027, pre-holiday delivery-r jonno order by 24 Dec.",
+      "action": "PI sign back, exact ETD confirm (24 Dec-er age), M3NC article/price confirm, Vietnam PP sample alada collect.",
+      "priority": "High",
+      "status": "Pending",
+      "cat": "PI"
+    },
+    {
+      "time": "22 Dec",
+      "sender": "Kelvin Sun — UTX/Unitex",
+      "subject": "Dec updated bulk PI U2612096635-1: US$6,007.12 exact, EC6 RHI add-on included",
+      "detail": "KI2F Anthracite Grey RHI +3,800 sets exact (need 3,600, extra +200). KI2F total 186,600 sets, booking-er cheye +703 extra. Ready 20 Jan 2027, by sea, T/T before shipment, EXF Hong Kong. Exact ETD + new colour mold confirm nai.",
+      "action": "Sign-back PI pathano confirm, ETD + mold (7 pcs vs 8 colours + new colour) confirm.",
+      "priority": "High",
+      "status": "Pending",
+      "cat": "PI"
+    },
+    {
+      "time": "21 Dec PI",
+      "sender": "Etextint",
+      "subject": "Dec PI S20261221244: 262,255 pcs / US$49,794.97, 52/52 rows exact, no ETD",
+      "detail": "KZNI 102,589, L49C 124,561, M6HI 11,088, LVN4 10,277, N2AR 9,153, LIYC 4,587 pcs. Confirm within 48 hours clause — deadline approx 23 Dec. EC6 RHI L49C Anthracite Grey 1,346 pcs PI-te nai, revised PI lagbe.",
+      "action": "Signed-back PI + RHI add-on booking + ETD request mail geche kina verify; na gele 23 Dec-er age pathao.",
+      "priority": "Urgent",
+      "status": "Pending",
+      "cat": "PI"
+    },
+    {
+      "time": "11:04 sent",
+      "sender": "Prym Fashion Asia Pacific",
+      "subject": "Dec 5 PIs total US$16,167.39, delivery approx 29 Jan 2027 — sign-back mail sent",
+      "detail": "MCJG 84,500 set US$12,604.04, LMO1 38,800 set US$2,201.91, KO1A 6,600 set US$458.31, KUE7 3,000 set US$288.63, die mould US$614.50. EC6 RHI PI extra diye cover, revision lagbe na. LC at Sight, FOB Hong Kong.",
+      "action": "Exact ETD reply wait; PP sample courier collect follow-up.",
+      "priority": "Normal",
+      "status": "Waiting",
+      "cat": "PI"
+    },
+    {
+      "time": "15:03",
+      "sender": "Button International",
+      "subject": "Nov invoice T351-261200225: US$452.12 exact, shipping 23 Dec 2026",
+      "detail": "KIPI bulk 24,100 + PP 300 = 24,400 pcs, 1 carton, NW 1.3 kg / GW 1.5 kg, EXW, T/T before shipment. Invoice qty 24,401 dekhay (US$30 handling 1 pc dhora). Ship mode/AWB blank.",
+      "action": "TT copy shoho ship mode + draft AWB chao; draft Outlook-e bosano na chat-e rakha decision.",
+      "priority": "High",
+      "status": "Pending",
+      "cat": "Shipment"
+    },
+    {
+      "time": "14:59",
+      "sender": "Jinwon",
+      "subject": "Dec PI 26/12/02-JV/DBN exact: 4,373 Yds / US$802.01",
+      "detail": "A8G95 M4TK webbing TNF Black JK3, 2,794 pcs x 1.517 Yds +2% = 4,323.27 bulk + 50 PP. Price US$0.1834/Yd chart exact. Exact ETD nai (After Payment), payment term sheet-e 90 Days LC/TT vs PI T/T before shipment mismatch.",
+      "action": "ETD + payment term confirm kore sign back. Revision draft pathano jabe na (deleted).",
+      "priority": "Normal",
+      "status": "Pending",
+      "cat": "PI"
+    },
+    {
+      "time": "22 Dec",
+      "sender": "Shanghai Jiuyu",
+      "subject": "Dec EKQ fabric PI JYSC20261222010: 9,906 Yds / US$35,661.60, ready 26 Jan 2027",
+      "detail": "Booking/CAD exact, sign-back OK.",
+      "action": "ETD + ship mode confirm kore sign back.",
+      "priority": "Normal",
+      "status": "Pending",
+      "cat": "PI"
+    },
+    {
+      "time": "13:47",
+      "sender": "Lewis Yuen — Checkpoint",
+      "subject": "Dec waist-tag PO received, OA soon; A8J6T waist tag working on it",
+      "detail": "Dec N7TF order forms 9 styles 71,475 pcs (1% wastage + CEILING 25/size). N1E printed inseam TP 27/29/31 inch vs form 28/30/32 inch confirm lagbe.",
+      "action": "OA/layout ashle check; inseam confirm; A8J6T PI + exact ETD chase.",
+      "priority": "High",
+      "status": "Waiting",
+      "cat": "Label"
+    },
+    {
+      "time": "Morning",
+      "sender": "Mushfiqur Bhuiyan — Paxar BD",
+      "subject": "Hangtag order received confirmed, PI to follow",
+      "detail": "Booking mail subject Dec'26 18 styles, body-te Nov'26 16 styles lekha — wording mismatch. Avery Dec form 440,332 pcs, BD17. Q04 N7V0/N934 F27 item, HOLD/brand decision pending. Lisa Zhang updated TNF order form 21 Dec (MUA6 formula fix + S28CRESKRAP) next order-e use.",
+      "action": "PI/layout/delivery date chase; subject/body mismatch correction decision; Q04 HOLD decision chara Avery send na.",
+      "priority": "High",
+      "status": "Pending",
+      "cat": "Label"
+    },
+    {
+      "time": "08:44–11:18",
+      "sender": "Muzahid / Shamim (CAD)",
+      "subject": "CAD consumption received: ECB/G95/JZP/EKQ/JT0 + Q04 zipper measurement; Shamim booking sheets 30 files",
+      "detail": "CAD NET ekhon 14/18 styles, IE 17/18 (Q04 IE missing). EC5/EC6/EC8/EC9 shell consumption booking sheet theke post cost-e input, lining/interlining NET pending. Fabric folder check: 11 rows total 48.2 Yds short top-up, Shinih HS style A89HR lekha (A89HS hobe), EKQ Delicacy Revised only send (original DO_NOT_SEND).",
+      "action": "48.2 Yds top-up, Shinih corrected sheet mail decision, Q04 IE + EC5-9 lining/interlining NET collect.",
+      "priority": "High",
+      "status": "Pending",
+      "cat": "CAD"
+    },
+    {
+      "time": "12:06 / 12:08 sent",
+      "sender": "Queenie Ng — Morito / Jan Wang — Best Pacific",
+      "subject": "Dec PI waiting mails sent; Morito rounded 69,900 pcs, Best Pacific 35,617 Yds",
+      "detail": "Morito LW3B 42,200 + LJ45 27,700 pcs. Queenie leave 22 Dec–3 Jan, HK office closed 25–26 Dec + 31 Dec–1 Jan. Best Pacific booking received confirm 21 Dec, PI ekhono ashe nai.",
+      "action": "PI/ETD reply wait; Morito reply January-te aste pare.",
+      "priority": "Normal",
+      "status": "Waiting",
+      "cat": "PI"
+    },
+    {
+      "time": "22 Dec",
+      "sender": "Morito (INV/PL SC1103901285)",
+      "subject": "Nov INV/PL exact: 37,400 pcs / US$1,025.20",
+      "detail": "Bulk 36,800 pcs US$1,008.60 + sample 600 pcs US$16.60, 2 cartons, GW 8.70 kg, CBM 0.0358. Sample bulk-er sathe pack.",
+      "action": "Shipment/ETD confirm; sample GW inclusion clear koro.",
+      "priority": "Normal",
+      "status": "Waiting",
+      "cat": "Shipment"
+    },
+    {
+      "time": "07:59",
+      "sender": "Maria — YKK",
+      "subject": "Nov zipper BTB LC received acknowledged, docs follow-up",
+      "detail": "AMN copy US$82,553.37 Parvez share koreche 21 Dec. A8PHK ready 22 Dec, A8J6T shoho baki 24 Dec ready bola.",
+      "action": "Style-wise separate ETD + shipping docs chase draft send decision.",
+      "priority": "High",
+      "status": "Pending",
+      "cat": "Shipment"
+    },
+    {
+      "time": "22 Dec",
+      "sender": "Commercial / Import team (CC mails)",
+      "subject": "Delicacy CFS cut-off 22 Dec 15:00, SITC HUIMING 2616S ETD 27 Dec ETA 4 Jan; Huajin China bulk loading 23 Dec 08:00, LC not issued",
+      "detail": "Formosa A8EC5 cut-off 23 Dec 15:00 same vessel. Apex balance lot shade reject, re-dye ok hole earliest delivery 23 Dec. Faswell collected 21 Dec AWB, arrival/in-house confirm nai. Budget submission 24 Dec. Goldmine/Best Pacific/Toray payment 23 Dec, Faswell/UTX payment 24 Dec.",
+      "action": "Cut-off/loading/LC status confirm; budget submission 24 Dec-er age ready.",
+      "priority": "Urgent",
+      "status": "Pending",
+      "cat": "Deadline"
+    }
+  ]
+}
