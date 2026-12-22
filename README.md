@@ -1,4 +1,4 @@
-# Sazzad Hossen — Merchandising Automation Scripts
+# Merchandising AI Agent
 
 ERP, Outlook and merchandising workflow scripts. Open `index.html` or visit the GitHub Pages live site.
 
