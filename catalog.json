@@ -1,0 +1,200 @@
+[
+ {
+  "name": "ERP Browser Agent",
+  "cat": "ERP",
+  "desc": "Playwright visible-browser agent: manual login, CSV/XLSX Style+BOM fill, screenshot preview, save only after SEND typed.",
+  "date": "22 Dec 2026",
+  "dl": "scripts/erp-browser-agent-ERP_Browser_Agent_22Dec2026.zip",
+  "size": "8 KB",
+  "how": "Extract, install_once.bat, run_agent.bat choice 1 dry-run first."
+ },
+ {
+  "name": "ERP Auto Input (main)",
+  "cat": "ERP",
+  "desc": "Main ERP auto-input engine: style master, assortment, BOM, costing payloads with preview + SEND gate.",
+  "date": "12 Dec 2026",
+  "dl": "scripts/erp-auto-input-main-erp_auto_input.py",
+  "size": "35 KB",
+  "how": "Configure ERP URL/credentials locally, preview, then SEND."
+ },
+ {
+  "name": "ERP BOM Input",
+  "cat": "ERP",
+  "desc": "Estimate BOM input from prepared data, colour-wise rows.",
+  "date": "12 Dec 2026",
+  "dl": "scripts/erp-bom-input-erp_bom_input.py",
+  "size": "5 KB",
+  "how": "Prepare BOM CSV, dry-run, verify screenshot."
+ },
+ {
+  "name": "ERP Style Master Batch",
+  "cat": "ERP",
+  "desc": "Batch style-master creation for a full buy (Nov 16 styles live-proven).",
+  "date": "12 Dec 2026",
+  "dl": "scripts/erp-style-master-batch-erp_style_master_batch_input.py",
+  "size": "8 KB",
+  "how": "Buy-file style list in, preview each, SEND."
+ },
+ {
+  "name": "ERP Gate Pass Auto",
+  "cat": "ERP",
+  "desc": "Gate pass creation automation, live-proven area.",
+  "date": "13 Dec 2026",
+  "dl": "scripts/erp-gate-pass-auto-erp_gatepass_auto.py",
+  "size": "5 KB",
+  "how": "Check dept/item, preview, confirm."
+ },
+ {
+  "name": "ERP Buy Agent v3",
+  "cat": "ERP",
+  "desc": "Buy-wise ERP helper: costing/TNA/PO document downloads per buy.",
+  "date": "14 Dec 2026",
+  "dl": "scripts/erp-buy-agent-v3-erp_buy_agent_v3.py",
+  "size": "7 KB",
+  "how": "Select buy, run, PDFs saved locally."
+ },
+ {
+  "name": "ERP CSV Generator",
+  "cat": "ERP",
+  "desc": "Generates ERP-ready CSV input files from buy data.",
+  "date": "13 Dec 2026",
+  "dl": "scripts/erp-csv-generator-csv_generator.py",
+  "size": "5 KB",
+  "how": "Input sheet in, ERP CSV out."
+ },
+ {
+  "name": "Pepper Outlook v15",
+  "cat": "Outlook",
+  "desc": "Inbox/Sent folder-wise save to D:\\PepperMail, Outbox drafts to Outlook Drafts with signature, attachment support, APPROVED: YES send gate.",
+  "date": "22 Dec 2026",
+  "dl": "scripts/pepper-outlook-v15-pepper_outlook_v15_attachment_fix_22Dec2026.zip",
+  "size": "11 KB",
+  "how": "Replace D:\\AI\\Outlook\\pepper_outlook.py, Task Scheduler every 15 min."
+ },
+ {
+  "name": "Outlook Local Agent",
+  "cat": "Outlook",
+  "desc": "Local helper: mail folder indexing and draft preparation on office PC.",
+  "date": "20 Dec 2026",
+  "dl": "scripts/outlook-local-agent-outlook_local_agent.zip",
+  "size": "4 KB",
+  "how": "Extract, run .bat, Outlook open rakhte hobe."
+ },
+ {
+  "name": "Outlook Backup AI",
+  "cat": "Outlook",
+  "desc": "Outlook mail backup/export helper for AI checking.",
+  "date": "20 Dec 2026",
+  "dl": "scripts/outlook-backup-ai-outlook_backup_ai.zip",
+  "size": "3 KB",
+  "how": "Run, backup folder check."
+ },
+ {
+  "name": "Outlook App Connect Check",
+  "cat": "Outlook",
+  "desc": "PC Outlook / Microsoft Graph connection checker (IT permission route).",
+  "date": "21 Dec 2026",
+  "dl": "scripts/outlook-app-connect-check-Outlook_App_Connect_Script_21Dec2026.zip",
+  "size": "5 KB",
+  "how": "Run check first; Graph needs IT approval."
+ },
+ {
+  "name": "All-in-One Agent FINAL",
+  "cat": "Merchandising",
+  "desc": "Full buy workflow menu 1-10 + RUN ALL: intake, TP collect, CAD forms (Shamim format), booking, draft, Drive pack, PI check, post cost, ERP pack, tracking.",
+  "date": "21 Dec 2026",
+  "dl": "scripts/all-in-one-agent-final-All_In_One_Agent_FINAL_21Dec2026.zip",
+  "size": "159 KB",
+  "how": "Extract to D:\\AI\\Master Agent, run_agent.bat, menu 11 RUN ALL."
+ },
+ {
+  "name": "TNA Checker",
+  "cat": "Merchandising",
+  "desc": "Streamlit TNA checker: holiday rules (16 Dec, Eid window, Fri/Sat LC, Friday in-house), Excel/PDF compare, report.",
+  "date": "30 Nov 2026",
+  "dl": "scripts/tna-checker-TNA_Checker.zip",
+  "size": "33 KB",
+  "how": "pip install -r requirements.txt, streamlit run app/streamlit_app.py."
+ },
+ {
+  "name": "Sazzad Booking Tool",
+  "cat": "Merchandising",
+  "desc": "Booking quantity tool: garments x consumption x (1+wastage), supplier sheets.",
+  "date": "6 Dec 2026",
+  "dl": "scripts/sazzad-booking-tool-Sazzad_Booking_Tool.zip",
+  "size": "144 KB",
+  "how": "Input template fill, run booking_tool.py."
+ },
+ {
+  "name": "Buy Automation System",
+  "cat": "Merchandising",
+  "desc": "Buy automation: CAD form generation, PI price extraction, merch agent pipeline.",
+  "date": "6-7 Dec 2026",
+  "dl": "scripts/buy-automation-system-BuyAutomation_System.zip",
+  "size": "3.6 MB",
+  "how": "run_buy.py with buy inputs."
+ },
+ {
+  "name": "TP BOM Parser",
+  "cat": "Merchandising",
+  "desc": "Parses Tech Pack BOM into structured booking data.",
+  "date": "13 Nov 2026",
+  "dl": "scripts/tp-bom-parser-parse_tp_bom.py",
+  "size": "7 KB",
+  "how": "TP PDF path diye run."
+ },
+ {
+  "name": "CAD Forms Builder",
+  "cat": "Merchandising",
+  "desc": "Builds CAD booking consumption forms per style/colour.",
+  "date": "13 Nov 2026",
+  "dl": "scripts/cad-forms-builder-build_cad_forms.py",
+  "size": "23 KB",
+  "how": "Style data in, CAD .xlsm forms out."
+ },
+ {
+  "name": "Post Cost Builder (Nov)",
+  "cat": "Merchandising",
+  "desc": "Nov buy post-cost workbook builder (18k+ lines logic, PI-price floor, header checks). Private data thakay download included na.",
+  "date": "20 Nov 2026",
+  "dl": "",
+  "size": "",
+  "how": "Pepper cloud-e run hoy; data private."
+ },
+ {
+  "name": "Supplier Tracking Builder",
+  "cat": "Merchandising",
+  "desc": "All-suppliers tracking chart builder from booking/PI/mail data. Private.",
+  "date": "18 Nov 2026",
+  "dl": "",
+  "size": "",
+  "how": "Pepper auto-update kore."
+ },
+ {
+  "name": "Supplier Colour-wise ERP Files",
+  "cat": "Merchandising",
+  "desc": "Colour-wise supplier ERP files so booking qty = PI qty/value for PO generation. Private data.",
+  "date": "3 Dec 2026",
+  "dl": "",
+  "size": "",
+  "how": "ERP PO age run, freight excluded."
+ },
+ {
+  "name": "PI Price Extractor",
+  "cat": "Merchandising",
+  "desc": "Extracts unit prices from supplier PI PDFs for post cost.",
+  "date": "6 Dec 2026",
+  "dl": "scripts/pi-price-extractor-extract_pi_prices.py",
+  "size": "11 KB",
+  "how": "PI folder diye run."
+ },
+ {
+  "name": "Dec Post Cost Auto Build",
+  "cat": "Merchandising",
+  "desc": "Dec buy Nov-format post cost auto-input build (CAD NET/IE/PI). Private prices.",
+  "date": "22 Dec 2026",
+  "dl": "",
+  "size": "",
+  "how": "30-min auto-input master sheet-e."
+ }
+]
