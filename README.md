@@ -1,7 +1,13 @@
 # Merchandising AI Agent
 
-ERP, Outlook and merchandising workflow scripts. Open `index.html` or visit the GitHub Pages live site.
+ERP, Outlook and merchandising workflow scripts by Sazzad Hossen.
 
-Downloads are sanitized (no credentials/personal data/private buy data). Private builders are catalogued without download.
+Pages:
+- `index.html` — HOME
+- `outlook.html` — OUTLOOK scripts
+- `erp.html` — ERP scripts
+- `merchandising.html` — MERCHANDISING scripts
 
-Update rule: new script version hole `scripts/`-e add kore `catalog.json` + index DATA update kore GitHub-e push.
+Downloads in `scripts/` are sanitized (no credentials/personal data/private buy data). Private builders are catalogued without download.
+
+Update rule: new script version hole `scripts/`-e add kore `catalog.json` + category page DATA update kore GitHub-e push.
